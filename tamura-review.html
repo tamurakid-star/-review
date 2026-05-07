@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>たむら歯科・こども矯正歯科 — 口コミ・ご意見</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#faf8f3;--warm-white:#ffffff;--ink:#2a2218;--ink-muted:#7a6f63;--gold:#c8963e;--gold-light:#f5e9d3;--sage:#6b8f71;--sage-light:#e8f0e9;--red-soft:#c94040;--border:rgba(42,34,24,0.1);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);font-family:'Noto Sans JP',sans-serif;color:var(--ink);min-height:100vh;display:flex;align-items:flex-start;justify-content:center;padding:40px 16px 60px}
+.wrap{width:100%;max-width:420px}
+.header{text-align:center;margin-bottom:36px;animation:fadeUp .5s ease both}
+.store-name{font-family:'Noto Serif JP',serif;font-size:20px;font-weight:600;letter-spacing:.05em}
+.header-sub{font-size:13px;color:var(--ink-muted);margin-top:6px}
+.gold-line{width:40px;height:2px;background:var(--gold);margin:14px auto 0;border-radius:2px}
+.card{background:var(--warm-white);border-radius:var(--radius);border:1px solid var(--border);padding:32px 28px;animation:fadeUp .5s .1s ease both}
+.card-title{font-family:'Noto Serif JP',serif;font-size:17px;font-weight:600;text-align:center;margin-bottom:8px}
+.card-desc{font-size:13px;color:var(--ink-muted);text-align:center;margin-bottom:28px;line-height:1.7}
+.stars{display:flex;justify-content:center;gap:10px;margin-bottom:10px}
+.star-btn{background:none;border:none;cursor:pointer;padding:6px;border-radius:50%;transition:transform .15s ease,background .15s;-webkit-tap-highlight-color:transparent}
+.star-btn:hover{background:var(--gold-light);transform:scale(1.15)}
+.star-btn:active{transform:scale(.95)}
+.star-btn svg{width:44px;height:44px;display:block}
+.star-label{text-align:center;font-size:12px;color:var(--ink-muted);min-height:18px}
+.panel-high{display:none;text-align:center;animation:fadeUp .35s ease both}
+.big-msg{font-family:'Noto Serif JP',serif;font-size:20px;font-weight:600;margin-bottom:10px}
+.sub-msg{font-size:13px;color:var(--ink-muted);line-height:1.8;margin-bottom:28px}
+.btn-google{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px;background:var(--gold);color:#fff;font-family:'Noto Sans JP',sans-serif;font-size:15px;font-weight:500;border:none;border-radius:12px;cursor:pointer;text-decoration:none;letter-spacing:.03em;transition:opacity .15s,transform .15s}
+.btn-google:hover{opacity:.9;transform:translateY(-1px)}
+.btn-skip{display:block;margin-top:14px;font-size:12px;color:var(--ink-muted);text-align:center;cursor:pointer;text-decoration:underline;background:none;border:none}
+.panel-low{display:none;animation:fadeUp .35s ease both}
+.low-msg{font-size:14px;color:var(--ink-muted);text-align:center;line-height:1.8;margin-bottom:22px}
+.panel-low label{display:block;font-size:13px;font-weight:500;color:var(--ink);margin-bottom:8px}
+.panel-low textarea{width:100%;min-height:120px;padding:14px;font-family:'Noto Sans JP',sans-serif;font-size:14px;color:var(--ink);background:var(--cream);border:1px solid var(--border);border-radius:10px;resize:vertical;outline:none;line-height:1.7;margin-bottom:16px;transition:border-color .2s}
+.panel-low textarea:focus{border-color:var(--gold)}
+.panel-low input[type=text]{width:100%;padding:12px 14px;font-family:'Noto Sans JP',sans-serif;font-size:14px;color:var(--ink);background:var(--cream);border:1px solid var(--border);border-radius:10px;outline:none;margin-bottom:20px;transition:border-color .2s}
+.panel-low input[type=text]:focus{border-color:var(--gold)}
+.btn-send{width:100%;padding:16px;background:var(--sage);color:#fff;font-family:'Noto Sans JP',sans-serif;font-size:15px;font-weight:500;border:none;border-radius:12px;cursor:pointer;letter-spacing:.03em;transition:opacity .15s,transform .15s}
+.btn-send:hover{opacity:.9}
+.btn-send:active{transform:scale(.98)}
+.btn-send:disabled{opacity:.5;cursor:not-allowed}
+.panel-done{display:none;text-align:center;animation:fadeUp .35s ease both}
+.done-icon{width:56px;height:56px;background:var(--sage-light);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+.done-title{font-family:'Noto Serif JP',serif;font-size:19px;font-weight:600;margin-bottom:10px}
+.done-sub{font-size:13px;color:var(--ink-muted);line-height:1.8}
+.err-msg{font-size:12px;color:var(--red-soft);text-align:center;margin-top:-8px;margin-bottom:14px;display:none}
+.spinner{display:inline-block;width:16px;height:16px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;vertical-align:middle;margin-right:6px}
+.footer{text-align:center;font-size:11px;color:var(--ink-muted);margin-top:24px;opacity:.6;animation:fadeUp .5s .2s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <p class="store-name">たむら歯科・こども矯正歯科</p>
+    <p class="header-sub">いつもありがとうございます</p>
+    <div class="gold-line"></div>
+  </div>
+  <div class="card">
+    <div id="panel-stars">
+      <p class="card-title">本日のご来院はいかがでしたか？</p>
+      <p class="card-desc">星をタップして教えてください</p>
+      <div class="stars">
+        <button class="star-btn" aria-label="★1" onclick="onStar(1)"><svg viewBox="0 0 44 44" fill="none"><polygon points="22,4 27.5,17 42,17 30.5,26 35,39 22,30.5 9,39 13.5,26 2,17 16.5,17" fill="#e5e0d8"/></svg></button>
+        <button class="star-btn" aria-label="★2" onclick="onStar(2)"><svg viewBox="0 0 44 44" fill="none"><polygon points="22,4 27.5,17 42,17 30.5,26 35,39 22,30.5 9,39 13.5,26 2,17 16.5,17" fill="#e5e0d8"/></svg></button>
+        <button class="star-btn" aria-label="★3" onclick="onStar(3)"><svg viewBox="0 0 44 44" fill="none"><polygon points="22,4 27.5,17 42,17 30.5,26 35,39 22,30.5 9,39 13.5,26 2,17 16.5,17" fill="#e5e0d8"/></svg></button>
+        <button class="star-btn" aria-label="★4" onclick="onStar(4)"><svg viewBox="0 0 44 44" fill="none"><polygon points="22,4 27.5,17 42,17 30.5,26 35,39 22,30.5 9,39 13.5,26 2,17 16.5,17" fill="#e5e0d8"/></svg></button>
+        <button class="star-btn" aria-label="★5" onclick="onStar(5)"><svg viewBox="0 0 44 44" fill="none"><polygon points="22,4 27.5,17 42,17 30.5,26 35,39 22,30.5 9,39 13.5,26 2,17 16.5,17" fill="#e5e0d8"/></svg></button>
+      </div>
+      <p class="star-label" id="star-label"></p>
+    </div>
+    <div class="panel-high" id="panel-high">
+      <p class="big-msg">ありがとうございます！</p>
+      <p class="sub-msg">嬉しいお言葉、スタッフ一同の励みになります。<br>よろしければGoogleにも口コミを投稿いただけますと大変嬉しいです。</p>
+      <a class="btn-google" href="https://g.page/r/CThSdOgbiQbeEAE/review" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24"><path d="M21.35 11.1H12v2.82h5.35c-.23 1.22-.93 2.24-1.97 2.92v2.43h3.18c1.86-1.71 2.93-4.24 2.93-6.9 0-.52-.05-1.03-.14-1.27z" fill="#fff"/><path d="M12 22c2.7 0 4.96-.9 6.61-2.43l-3.18-2.43c-.9.6-2.05.95-3.43.95-2.64 0-4.88-1.78-5.68-4.18H3.06v2.5A9.998 9.998 0 0012 22z" fill="#fff"/><path d="M6.32 13.91A6.01 6.01 0 016 12c0-.66.11-1.3.32-1.91V7.59H3.06A9.998 9.998 0 002 12c0 1.61.39 3.13 1.06 4.41l3.26-2.5z" fill="#fff"/><path d="M12 6.3c1.49 0 2.82.51 3.87 1.52l2.9-2.9C17.96 3.29 15.7 2.3 12 2.3A9.998 9.998 0 003.06 7.59l3.26 2.5C7.12 8.08 9.36 6.3 12 6.3z" fill="#fff"/></svg>
+        Googleで口コミを書く
+      </a>
+      <button class="btn-skip" onclick="showDone()">今回はスキップする</button>
+    </div>
+    <div class="panel-low" id="panel-low">
+      <p class="low-msg">ご不便をおかけして申し訳ありません。<br>改善のため、ぜひ詳しくお聞かせください。</p>
+      <label for="comment">ご意見・お気づきの点 <span style="color:var(--red-soft)">*</span></label>
+      <textarea id="comment" placeholder="例：待ち時間について、スタッフの対応について など"></textarea>
+      <label for="contact">お名前（任意）</label>
+      <input type="text" id="contact" placeholder="例：田村 太郎">
+      <p class="err-msg" id="err-msg">ご意見を入力してください</p>
+      <button class="btn-send" id="btn-send" onclick="submitLow()">送信する</button>
+    </div>
+    <div class="panel-done" id="panel-done">
+      <div class="done-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6b8f71" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <p class="done-title">ご意見をお受けしました</p>
+      <p class="done-sub">貴重なご意見をありがとうございます。<br>内容を確認し、サービス改善に活かしてまいります。</p>
+    </div>
+  </div>
+  <p class="footer">いただいたご意見は院内改善のみに使用いたします</p>
+</div>
+<script>
+const GAS_URL='https://script.google.com/macros/s/AKfycby_bU1Raqb044tEx9dU69EDwAvNfHMkV9ObaLsHbdeyvpfdGwhihNzQi-Uewg0Jc4Ve/exec';
+const labels=['','とても残念でした','残念でした','普通でした','良かったです！','最高でした！'];
+let selected=0;
+function onStar(v){
+  selected=v;
+  document.querySelectorAll('.star-btn svg polygon').forEach((p,i)=>{p.setAttribute('fill',i<v?'#c8963e':'#e5e0d8')});
+  document.getElementById('star-label').textContent=labels[v];
+  setTimeout(()=>{
+    document.getElementById('panel-stars').style.display='none';
+    if(v>=4){show('panel-high')}else{show('panel-low')}
+  },400);
+}
+function show(id){const el=document.getElementById(id);el.style.display='block';el.style.animation='none';requestAnimationFrame(()=>{el.style.animation=''})}
+function showDone(){document.getElementById('panel-high').style.display='none';show('panel-done')}
+async function submitLow(){
+  const comment=document.getElementById('comment').value.trim();
+  const contact=document.getElementById('contact').value.trim();
+  const errEl=document.getElementById('err-msg');
+  if(!comment){errEl.style.display='block';return}
+  errEl.style.display='none';
+  const btn=document.getElementById('btn-send');
+  btn.disabled=true;btn.innerHTML='<span class="spinner"></span>送信中...';
+  try{await fetch(GAS_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({rating:selected,comment,contact})})}catch(e){}
+  document.getElementById('panel-low').style.display='none';show('panel-done');
+}
+</script>
+</body>
+</html>
